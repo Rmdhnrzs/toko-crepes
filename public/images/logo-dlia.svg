@@ -1,0 +1,7 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="180" height="60" rx="18" fill="#FFF4DC"/>
+<circle cx="33" cy="30" r="18" fill="#F5A544"/>
+<path d="M21 32C29 18 42 18 47 32C38 27 30 27 21 32Z" fill="#7A4B2A"/>
+<text x="61" y="29" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#7A4B2A">D'lia</text>
+<text x="61" y="45" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#D97706">Crepes</text>
+</svg>

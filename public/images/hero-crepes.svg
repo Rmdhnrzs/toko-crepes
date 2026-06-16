@@ -1,0 +1,13 @@
+<svg width="900" height="650" viewBox="0 0 900 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="650" rx="50" fill="#FFF3D5"/>
+<circle cx="670" cy="120" r="95" fill="#FFE2A8"/>
+<circle cx="180" cy="500" r="130" fill="#FFEAC2"/>
+<path d="M199 430C307 221 573 193 703 431C517 371 381 373 199 430Z" fill="#C98137"/>
+<path d="M240 407C340 258 550 236 655 406C495 359 388 361 240 407Z" fill="#F6C26B"/>
+<path d="M312 381C395 300 507 295 590 381C477 348 407 349 312 381Z" fill="#7A4B2A"/>
+<circle cx="382" cy="330" r="24" fill="#FDF2D2"/>
+<circle cx="462" cy="316" r="22" fill="#FDF2D2"/>
+<circle cx="533" cy="339" r="24" fill="#FDF2D2"/>
+<path d="M283 455H622" stroke="#7A4B2A" stroke-width="18" stroke-linecap="round"/>
+<text x="245" y="535" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="#7A4B2A">Fresh Crepes</text>
+</svg>

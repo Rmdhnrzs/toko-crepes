@@ -1,0 +1,11 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="420" rx="32" fill="#FFF3D5"/>
+<circle cx="500" cy="78" r="64" fill="#FFE0A3"/>
+<path d="M130 279C207 129 400 109 510 279C365 235 267 237 130 279Z" fill="#C98137"/>
+<path d="M166 261C240 157 388 139 475 261C349 225 270 227 166 261Z" fill="#F6C26B"/>
+<path d="M226 239C287 183 373 181 434 239C350 215 294 216 226 239Z" fill="#7A4B2A"/>
+<circle cx="283" cy="204" r="16" fill="#FFF7E8"/>
+<circle cx="337" cy="195" r="15" fill="#FFF7E8"/>
+<circle cx="391" cy="210" r="16" fill="#FFF7E8"/>
+<text x="190" y="337" font-family="Arial, sans-serif" font-size="32" font-weight="800" fill="#7A4B2A">D'lia Crepes</text>
+</svg>

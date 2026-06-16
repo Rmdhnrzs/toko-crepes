@@ -1,0 +1,6 @@
+:root {
+    --dlia-cream: #fff7e8;
+    --dlia-orange: #f59f3a;
+    --dlia-brown: #7a4b2a;
+}
+body { background: var(--dlia-cream); }
